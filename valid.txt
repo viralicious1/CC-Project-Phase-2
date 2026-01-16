@@ -1,0 +1,14 @@
+WAYAL KAAM {
+    NUMBER a<-5$
+    NUMBER b<-7$
+    NUMBER c<-0$
+    c<-a+b$
+    AGAR (SACH) {
+        DIKHAO "TRUE"$
+    }
+    NAE_TU {
+        DIKHAO "FALSE"$
+    }
+    WAPIS a$
+    KHATAM
+}
